@@ -1,0 +1,10 @@
+.git
+node_modules
+public
+dist
+.vite
+*.tsbuildinfo
+.env
+.env.*
+*.log
+README.md
