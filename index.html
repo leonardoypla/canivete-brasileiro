@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Canivete Brasileiro — Pequenos utilitários para devs na era da IA</title>
+        <meta
+            name="description"
+            content="Canivete Brasileiro: 18 utilitários instantâneos, determinísticos e 100% locais para desenvolvedores na era da IA. Por y Plá Dev."
+        />
+        <meta name="theme-color" content="#009c3b" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+        <script>
+            (function () {
+                const stored = localStorage.getItem('appearance') || 'system';
+                const prefersDark = window.matchMedia(
+                    '(prefers-color-scheme: dark)',
+                ).matches;
+                if (stored === 'dark' || (stored === 'system' && prefersDark)) {
+                    document.documentElement.classList.add('dark');
+                }
+            })();
+        </script>
+
+        <style>
+            html {
+                background-color: #f4f6f0;
+            }
+            html.dark {
+                background-color: #08110d;
+            }
+        </style>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body class="font-sans antialiased">
+        <div id="root"></div>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
+</html>
