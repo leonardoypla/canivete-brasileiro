@@ -1,0 +1,119 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+    --font-sans:
+        'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+        monospace;
+
+    --radius-base: 5px;
+
+    --color-bg: var(--bg);
+    --color-main: var(--main);
+    --color-main-accent: var(--main-accent);
+    --color-neo-secondary: var(--neo-secondary);
+    --color-cyber-cyan: var(--cyber-cyan);
+    --color-neo-text: var(--neo-text);
+    --color-neo-border: var(--neo-border);
+    --color-neo-card: var(--neo-card);
+
+    --shadow-neo: 4px 4px 0px 0px var(--neo-border);
+    --shadow-neo-sm: 2px 2px 0px 0px var(--neo-border);
+    --shadow-neo-lg: 8px 8px 0px 0px var(--neo-border);
+    --shadow-cyber: 4px 4px 0px 0px var(--neo-border), 0 0 18px -4px var(--cyber-glow);
+}
+
+:root {
+    --bg: #f4f6f0;
+    --main: #009c3b;
+    --main-accent: #16a34a;
+    --neo-secondary: #ffdf00;
+    --cyber-cyan: #38bdf8;
+    --cyber-glow: rgba(0, 156, 59, 0.3);
+    --cyber-grid-line: rgba(15, 26, 20, 0.06);
+    --neo-text: #0f1a14;
+    --neo-border: #000000;
+    --neo-card: #ffffff;
+}
+
+.dark {
+    --bg: #08110d;
+    --main: #00a84b;
+    --main-accent: #34d399;
+    --neo-secondary: #facc15;
+    --cyber-cyan: #38bdf8;
+    --cyber-glow: rgba(52, 211, 153, 0.35);
+    --cyber-grid-line: rgba(52, 211, 153, 0.065);
+    --neo-text: #ecfdf5;
+    --neo-border: #000000;
+    --neo-card: #101e17;
+}
+
+@layer base {
+    body {
+        @apply bg-bg text-neo-text font-sans selection:bg-main selection:text-white;
+    }
+}
+
+@layer components {
+    .cyber-grid {
+        background-color: var(--bg);
+        background-image:
+            linear-gradient(to right, var(--cyber-grid-line) 1px, transparent 1px),
+            linear-gradient(to bottom, var(--cyber-grid-line) 1px, transparent 1px);
+        background-size: 26px 26px;
+    }
+
+    .neo-btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-base border-[3px] border-neo-border bg-main px-4 py-2 font-bold text-white shadow-cyber transition-all duration-150 cursor-pointer hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-none active:translate-x-[4px] active:translate-y-[4px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .neo-btn-card {
+        @apply inline-flex items-center justify-center gap-2 rounded-base border-[3px] border-neo-border bg-neo-card px-4 py-2 font-bold text-neo-text shadow-neo transition-all duration-150 cursor-pointer hover:border-cyber-cyan hover:text-main active:translate-x-[3px] active:translate-y-[3px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .neo-btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-base border-[3px] border-neo-border bg-neo-secondary px-4 py-2 font-bold text-black shadow-neo transition-all duration-150 cursor-pointer hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-none active:translate-x-[4px] active:translate-y-[4px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .neo-btn-cyber {
+        @apply inline-flex items-center justify-center gap-2 rounded-base border-[3px] border-neo-border bg-cyber-cyan px-4 py-2 font-bold text-black shadow-neo transition-all duration-150 cursor-pointer hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-none active:translate-x-[4px] active:translate-y-[4px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .neo-card {
+        @apply bg-neo-card border-[3px] border-neo-border rounded-base shadow-neo overflow-hidden transition-all duration-200 dark:ring-1 dark:ring-cyber-cyan/25;
+    }
+
+    .neo-card-interactive {
+        @apply bg-neo-card border-[3px] border-neo-border rounded-base shadow-neo overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-cyber dark:ring-1 dark:ring-cyber-cyan/25 dark:hover:ring-cyber-cyan/60;
+    }
+
+    .neo-badge {
+        @apply inline-flex items-center gap-1.5 rounded-base border-[2px] border-neo-border bg-neo-secondary px-3 py-1 text-xs font-bold text-black shadow-neo-sm;
+    }
+
+    .neo-input {
+        @apply w-full rounded-base border-[2px] border-neo-border bg-bg px-3 py-2 text-sm text-neo-text placeholder:opacity-55 focus:border-main focus:outline-none;
+    }
+
+    .neo-textarea {
+        @apply w-full rounded-base border-[2px] border-neo-border bg-bg p-3 text-sm leading-relaxed text-neo-text placeholder:opacity-55 focus:border-main focus:outline-none;
+    }
+
+    .neo-select {
+        @apply rounded-base border-[2px] border-neo-border bg-bg px-3 py-2 text-sm font-bold text-neo-text focus:border-main focus:outline-none cursor-pointer;
+    }
+
+    .neo-scanlines {
+        background-image: linear-gradient(
+            rgba(0, 240, 255, 0) 50%,
+            rgba(0, 0, 0, 0.22) 50%
+        );
+        background-size: 100% 4px;
+    }
+
+    .cyber-hud-tag {
+        @apply inline-flex items-center gap-1.5 rounded-base border-[2px] border-neo-border bg-cyber-cyan px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-black uppercase shadow-neo-sm;
+    }
+}
