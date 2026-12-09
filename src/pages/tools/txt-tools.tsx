@@ -488,7 +488,7 @@ export function TimestampCronTool() {
                                     key={i}
                                     className="rounded-base border-[2px] border-neo-border bg-bg px-3 py-1.5 text-xs font-bold"
                                 >
-                                    #{i + 1} — {run}
+                                    #{i + 1} - {run}
                                 </div>
                             ))}
                         </div>

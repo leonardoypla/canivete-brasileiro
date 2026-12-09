@@ -121,8 +121,8 @@ export default function App() {
 
     useEffect(() => {
         document.title = activeTool
-            ? `${activeTool.shortName} — Canivete Brasileiro`
-            : 'Canivete Brasileiro — Utilitários Dev';
+            ? `${activeTool.shortName} | Canivete Brasileiro`
+            : 'Canivete Brasileiro | Utilitários Dev';
     }, [activeTool]);
 
     return (

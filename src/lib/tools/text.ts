@@ -1,4 +1,4 @@
-// 04 // TXT & UI — JSON Formatter/Diff, Lorem/Brasil Ipsum, Timestamp/Cron BR, Cores HEX/RGB/HSL/OKLCH + WCAG
+// 04 // TXT & UI | JSON Formatter/Diff, Lorem/Brasil Ipsum, Timestamp/Cron BR, Cores HEX/RGB/HSL/OKLCH + WCAG
 
 // JSON helpers
 export function sortObjectKeys(value: unknown): unknown {

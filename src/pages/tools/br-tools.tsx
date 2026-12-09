@@ -290,7 +290,7 @@ export function PessoaBrTool() {
                             <option value="">Aleatório</option>
                             {BR_STATES.map((s) => (
                                 <option key={s.uf} value={s.uf}>
-                                    {s.uf} — {s.city}
+                                    {s.uf} - {s.city}
                                 </option>
                             ))}
                         </select>
@@ -346,7 +346,7 @@ export function PessoaBrTool() {
                                     ['Profissão', first.profissao],
                                     [
                                         'Endereço',
-                                        `${first.logradouro}, ${first.bairro} — ${first.cidade}/${first.uf}`,
+                                        `${first.logradouro}, ${first.bairro} - ${first.cidade}/${first.uf}`,
                                     ],
                                 ] as const
                             ).map(([label, val]) => (

@@ -1,17 +1,17 @@
-// 01 // BR — Dados Brasileiros (CPF, CNPJ Clássico & Alfanumérico 2026, Pessoa Mock, Luhn, CEP/Telefone)
+// 01 // BR | Dados Brasileiros (CPF, CNPJ Clássico & Alfanumérico 2026, Pessoa Mock, Luhn, CEP/Telefone)
 
 export const CPF_REGIONS: Array<{ digit: string; label: string }> = [
     { digit: '', label: 'Aleatório (Qualquer UF)' },
-    { digit: '1', label: '1 — DF, GO, MS, MT, TO' },
-    { digit: '2', label: '2 — AC, AM, AP, PA, RO, RR' },
-    { digit: '3', label: '3 — CE, MA, PI' },
-    { digit: '4', label: '4 — AL, PB, PE, RN' },
-    { digit: '5', label: '5 — BA, SE' },
-    { digit: '6', label: '6 — MG' },
-    { digit: '7', label: '7 — ES, RJ' },
-    { digit: '8', label: '8 — SP' },
-    { digit: '9', label: '9 — PR, SC' },
-    { digit: '0', label: '0 — RS' },
+    { digit: '1', label: '1 - DF, GO, MS, MT, TO' },
+    { digit: '2', label: '2 - AC, AM, AP, PA, RO, RR' },
+    { digit: '3', label: '3 - CE, MA, PI' },
+    { digit: '4', label: '4 - AL, PB, PE, RN' },
+    { digit: '5', label: '5 - BA, SE' },
+    { digit: '6', label: '6 - MG' },
+    { digit: '7', label: '7 - ES, RJ' },
+    { digit: '8', label: '8 - SP' },
+    { digit: '9', label: '9 - PR, SC' },
+    { digit: '0', label: '0 - RS' },
 ];
 
 function randInt(min: number, max: number): number {

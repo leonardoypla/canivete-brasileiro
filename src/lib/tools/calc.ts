@@ -1,4 +1,4 @@
-// 05 // CALC — PJ vs CLT & Valor Hora BR, Proporção/Aspect Ratio/Regra de 3, Unidades CSS & clamp()
+// 05 // CALC | PJ vs CLT & Valor Hora BR, Proporção/Aspect Ratio/Regra de 3, Unidades CSS & clamp()
 
 export function formatBRL(value: number): string {
     return new Intl.NumberFormat('pt-BR', {

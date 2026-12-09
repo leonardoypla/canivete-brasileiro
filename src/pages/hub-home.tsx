@@ -15,9 +15,7 @@ import {
 } from '@/data/tools-registry';
 import { cn } from '@/lib/utils';
 
-// TODO: Quando cadastrar seu e-mail oficial, preencha abaixo (ex: 'contato@ypla.dev')
-// ou substitua o submit pelo seu endpoint de formulário / API.
-const SUGGESTION_EMAIL = '';
+const SUGGESTION_EMAIL = 'contato@ypla.dev';
 
 export function HubHome({
     onSelectTool,
@@ -132,9 +130,9 @@ export function HubHome({
                                         Sugestão recebida!
                                     </p>
                                     <p className="mt-0.5 text-xs opacity-85">
-                                        {SUGGESTION_EMAIL
-                                            ? 'Abrimos seu cliente de e-mail com a sugestão preenchida.'
-                                            : 'Estrutura pronta — assim que o e-mail oficial for cadastrado, o envio será automático.'}
+                                        Abrimos seu cliente de e-mail com a
+                                        sugestão preenchida. Obrigado por
+                                        contribuir!
                                     </p>
                                 </div>
                             </div>

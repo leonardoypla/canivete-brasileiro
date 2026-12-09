@@ -373,7 +373,7 @@ export function IdsSecretsTool() {
 export function Base64UrlTool() {
     const [codec, setCodec] = useState<'base64' | 'base64url' | 'url' | 'html'>('base64');
     const [direction, setDirection] = useState<'encode' | 'decode'>('encode');
-    const [input, setInput] = useState('Canivete Brasileiro 🇧🇷 — ação & café!');
+    const [input, setInput] = useState('Canivete Brasileiro - ação & café!');
 
     const { output, error } = useMemo(() => {
         if (!input) return { output: '', error: null };

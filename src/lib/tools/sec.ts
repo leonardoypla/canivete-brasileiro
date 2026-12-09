@@ -1,4 +1,4 @@
-// 03 // SEC — JWT Decoder, UUID v4/v7, ULID, NanoID, Secrets/Senhas, Base64/URL/HTML UTF-8, Web Crypto Hash/HMAC
+// 03 // SEC | JWT Decoder, UUID v4/v7, ULID, NanoID, Secrets/Senhas, Base64/URL/HTML UTF-8, Web Crypto Hash/HMAC
 
 // Base64 UTF-8 safe
 export function encodeBase64Utf8(text: string, urlSafe = false): string {

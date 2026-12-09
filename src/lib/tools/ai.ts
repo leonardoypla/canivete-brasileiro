@@ -1,4 +1,4 @@
-// 02 // IA — Contador de Tokens & Custo LLM, Higienizador de Prompt (PII reversível), Conversor JSON/YAML/CSV/Markdown
+// 02 // IA | Contador de Tokens & Custo LLM, Higienizador de Prompt (PII reversível), Conversor JSON/YAML/CSV/Markdown
 
 export interface LlmModelPricing {
     id: string;
